@@ -7,10 +7,8 @@ And writes the resulting response audio to 'elo_pipeline_response.wav'.
 """
 
 import asyncio
-import io
 import os
 import sys
-import wave
 
 # Ensure project root is in sys.path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -18,25 +16,25 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import numpy as np
 import soundfile as sf
 
-from app.config import get_settings
-from app.audio.models import AudioSegment
-from app.core.database import init_database
-from app.audio.vad import SileroVAD
-from app.stt.moonshine import MoonshineSTT
-from app.stt.whisper import WhisperSTT
-from app.stt.fallback import FallbackSTT
-from app.tts.kokoro import KokoroTTS
 from app.ai.client import GroqClient
-from app.safety.matcher import SafetyMatcher
-from app.safety.rules import SafetyRuleEvaluator
-from app.safety.responses import SafetyResponses
-from app.safety.engine import InputSafetyEngine, OutputSafetyEngine
-from app.memory.store import MemoryStore
-from app.memory.retrieval import MemoryRetrieval
-from app.memory.policy import MemoryGate
-from app.sessions.manager import SessionManager
+from app.audio.models import AudioSegment
+from app.audio.vad import SileroVAD
+from app.config import get_settings
+from app.core.database import init_database
 from app.core.pipeline import AudioPipeline
 from app.core.state import RobotState
+from app.memory.policy import MemoryGate
+from app.memory.retrieval import MemoryRetrieval
+from app.memory.store import MemoryStore
+from app.safety.engine import InputSafetyEngine, OutputSafetyEngine
+from app.safety.matcher import SafetyMatcher
+from app.safety.responses import SafetyResponses
+from app.safety.rules import SafetyRuleEvaluator
+from app.sessions.manager import SessionManager
+from app.stt.fallback import FallbackSTT
+from app.stt.moonshine import MoonshineSTT
+from app.stt.whisper import WhisperSTT
+from app.tts.kokoro import KokoroTTS
 
 
 async def main():

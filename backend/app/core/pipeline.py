@@ -9,14 +9,14 @@ from __future__ import annotations
 
 import time
 import uuid
-from dataclasses import dataclass, field
-from typing import List, Optional
+from dataclasses import dataclass
+from typing import Optional
 
 from app.ai.client import GroqClient
 from app.ai.prompts import build_prompt
-from app.ai.schemas import ELOResponse, EmotionEnum, IntentEnum
+from app.ai.schemas import ELOResponse
 from app.audio.models import AudioResult, AudioSegment, TranscriptionResult
-from app.audio.preprocessing import AudioPreprocessor, ProcessedAudio, normalize_audio
+from app.audio.preprocessing import AudioPreprocessor, ProcessedAudio
 from app.audio.vad import SileroVAD
 from app.core.logging_setup import get_logger, set_request_context
 from app.core.metrics import metrics

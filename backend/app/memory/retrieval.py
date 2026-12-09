@@ -7,12 +7,11 @@ from __future__ import annotations
 
 import re
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import List
 
 from sqlalchemy import text
-from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.core.database import MemoryRecord, get_session_factory
+from app.core.database import get_session_factory
 from app.core.logging_setup import get_logger
 from app.core.metrics import metrics
 

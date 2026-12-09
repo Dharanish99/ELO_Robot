@@ -7,10 +7,9 @@ from __future__ import annotations
 
 import uuid
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import Optional
 
 from sqlalchemy import select, update
-from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import MemoryRecord, get_session_factory
 from app.core.logging_setup import get_logger

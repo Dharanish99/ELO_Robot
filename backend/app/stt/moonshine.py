@@ -6,13 +6,8 @@ Moonshine does not expose per-utterance confidence scores; confidence is always 
 
 from __future__ import annotations
 
-import io
-import tempfile
 import time
 from typing import Optional
-
-import numpy as np
-import soundfile as sf
 
 from app.audio.models import AudioSegment, TranscriptionResult
 from app.audio.preprocessing import audio_to_float32_tensor

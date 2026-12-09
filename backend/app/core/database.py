@@ -5,7 +5,6 @@ SQLAlchemy async with SQLite + FTS5 for memory retrieval.
 
 from __future__ import annotations
 
-import json
 from datetime import datetime, timezone
 from typing import Any, Optional
 

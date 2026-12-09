@@ -7,7 +7,6 @@ NEVER used in production.
 from __future__ import annotations
 
 import io
-import struct
 from typing import Optional
 
 import numpy as np

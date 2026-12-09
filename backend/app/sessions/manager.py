@@ -6,11 +6,9 @@ Creates, tracks, and ends conversation sessions.
 from __future__ import annotations
 
 import uuid
-from collections import defaultdict, deque
+from collections import deque
 from datetime import datetime, timezone
 from typing import Deque, Dict, List, Optional
-
-from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import SessionRecord, TurnRecord, get_session_factory
 from app.core.logging_setup import get_logger
@@ -88,6 +86,7 @@ class SessionManager:
         factory = get_session_factory()
         async with factory() as db:
             from sqlalchemy import update  # noqa: PLC0415
+
             from app.core.database import SessionRecord  # noqa: PLC0415
             await db.execute(
                 update(SessionRecord)

@@ -41,10 +41,10 @@ class HealthResponse(BaseModel):
 def _get_component_health() -> ComponentHealth:
     """Query the live health status of all components."""
     from app.main import (  # noqa: PLC0415
-        get_vad,
+        get_llm_client,
         get_stt,
         get_tts,
-        get_llm_client,
+        get_vad,
     )
 
     try:

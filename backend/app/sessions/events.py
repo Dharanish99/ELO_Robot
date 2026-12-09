@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import uuid
 from datetime import datetime, timezone
-from typing import Any, Callable, Dict, Optional
+from typing import Any, Dict, Optional
 
 from app.core.database import RobotEventRecord, get_session_factory
 from app.core.logging_setup import get_logger

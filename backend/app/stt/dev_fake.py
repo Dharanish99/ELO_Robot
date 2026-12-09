@@ -6,8 +6,6 @@ NEVER used in production.
 
 from __future__ import annotations
 
-import time
-
 from app.audio.models import AudioSegment, TranscriptionResult
 
 _FAKE_TRANSCRIPTS = [

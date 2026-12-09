@@ -13,14 +13,14 @@ from fastapi import FastAPI
 from app.core.logging_setup import configure_logging, get_logger
 
 if TYPE_CHECKING:
-    from app.audio.vad import SileroVAD
-    from app.stt.fallback import FallbackSTT
-    from app.tts.base import TTSEngine
     from app.ai.client import GroqClient
+    from app.audio.vad import SileroVAD
     from app.core.pipeline import AudioPipeline
+    from app.sessions.events import RobotEventHandler
     from app.sessions.manager import SessionManager
     from app.sessions.reports import ReportGenerator
-    from app.sessions.events import RobotEventHandler
+    from app.stt.fallback import FallbackSTT
+    from app.tts.base import TTSEngine
 
 logger = get_logger(__name__)
 
@@ -110,10 +110,10 @@ async def lifespan(app: FastAPI):
     await init_database(settings.DATABASE_URL)
 
     # ── Safety Knowledge ──────────────────────────────────────────────────────
-    from app.safety.matcher import SafetyMatcher  # noqa: PLC0415
-    from app.safety.rules import SafetyRuleEvaluator  # noqa: PLC0415
-    from app.safety.responses import SafetyResponses  # noqa: PLC0415
     from app.safety.engine import InputSafetyEngine, OutputSafetyEngine  # noqa: PLC0415
+    from app.safety.matcher import SafetyMatcher  # noqa: PLC0415
+    from app.safety.responses import SafetyResponses  # noqa: PLC0415
+    from app.safety.rules import SafetyRuleEvaluator  # noqa: PLC0415
 
     safety_path = settings.safety_knowledge_path()
     matcher = SafetyMatcher(safety_path)
@@ -226,9 +226,9 @@ async def lifespan(app: FastAPI):
         _llm = groq_client
 
     # ── Memory ────────────────────────────────────────────────────────────────
-    from app.memory.store import MemoryStore  # noqa: PLC0415
-    from app.memory.retrieval import MemoryRetrieval  # noqa: PLC0415
     from app.memory.policy import MemoryGate  # noqa: PLC0415
+    from app.memory.retrieval import MemoryRetrieval  # noqa: PLC0415
+    from app.memory.store import MemoryStore  # noqa: PLC0415
 
     memory_store = MemoryStore()
     memory_retrieval = MemoryRetrieval()
@@ -321,10 +321,10 @@ from .routers.robot_events import router as robot_events_router  # noqa: E402
 
 def create_app() -> FastAPI:
     from app.api.health import router as health_router  # noqa: PLC0415
+    from app.api.laptop_audio import router as laptop_audio_router
     from app.api.reports import router as reports_router  # noqa: PLC0415
     from app.api.websocket import router as ws_router  # noqa: PLC0415
     from app.api.websocket_v2 import router as ws_v2_router
-    from app.api.laptop_audio import router as laptop_audio_router
 
     app = FastAPI(
         title="ELO AI Backend",

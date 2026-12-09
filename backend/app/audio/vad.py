@@ -8,7 +8,6 @@ from __future__ import annotations
 import time
 from typing import List, Optional, Tuple
 
-import numpy as np
 import torch
 
 from app.audio.models import AudioSegment, VADResult

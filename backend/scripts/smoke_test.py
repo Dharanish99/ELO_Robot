@@ -14,15 +14,14 @@ Or with auto-start:
 
 from __future__ import annotations
 
+import argparse
 import asyncio
 import json
 import os
-import struct
+import subprocess
 import sys
 import time
 import uuid
-import argparse
-import subprocess
 from typing import Optional
 
 import numpy as np
@@ -31,6 +30,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from dotenv import load_dotenv
+
 load_dotenv()
 
 if hasattr(sys.stdout, "reconfigure"):

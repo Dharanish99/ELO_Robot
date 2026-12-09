@@ -7,7 +7,6 @@ No LLM involvement in this decision.
 from __future__ import annotations
 
 import re
-from typing import List
 
 from app.core.logging_setup import get_logger
 

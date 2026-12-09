@@ -17,7 +17,6 @@ Optional local playback:
 from __future__ import annotations
 
 import argparse
-import audioop
 import json
 import math
 import os

@@ -20,6 +20,7 @@ import urllib.request
 
 # Load environment variables from .env
 from dotenv import load_dotenv
+
 load_dotenv()
 
 # Add project root to path

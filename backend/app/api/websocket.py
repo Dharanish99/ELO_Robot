@@ -7,7 +7,6 @@ Authentication, audio buffering, and pipeline dispatch.
 from __future__ import annotations
 
 import json
-import uuid
 from typing import Dict, Optional
 
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
@@ -100,8 +99,8 @@ async def robot_websocket(websocket: WebSocket):
     # ── Import app-level singletons (set during lifespan) ─────────────────────
     from app.main import (  # noqa: PLC0415
         get_pipeline,
-        get_session_manager,
         get_report_generator,
+        get_session_manager,
     )
 
     pipeline: AudioPipeline = get_pipeline()

@@ -12,7 +12,6 @@ from typing import List, Optional
 from app.ai.persona import (
     ELO_IDENTITY,
     ELO_SAFETY_POLICY,
-    format_conversation_history,
     format_memory_context,
 )
 from app.ai.schemas import _SCHEMA_INSTRUCTIONS

@@ -10,16 +10,15 @@ import json
 import uuid
 from collections import Counter
 from datetime import datetime, timezone
-from typing import Dict, List, Optional
+from typing import List, Optional
 
-from sqlalchemy import select, text
-from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select
 
 from app.core.database import (
     ReportRecord,
+    RobotEventRecord,
     SessionRecord,
     TurnRecord,
-    RobotEventRecord,
     get_session_factory,
 )
 from app.core.logging_setup import get_logger
@@ -262,7 +261,6 @@ class ReportGenerator:
         One optional LLM call for a natural-language summary.
         Strict token limit. Failure does not break report generation.
         """
-        from app.ai.schemas import ELOResponse  # noqa: PLC0415
 
         context = (
             f"Session duration: {duration_minutes:.0f} minutes. "
@@ -286,7 +284,6 @@ class ReportGenerator:
         ]
 
         try:
-            import groq  # noqa: PLC0415
             # Use raw completion for report summary — not ELOResponse format
             response = await self._llm_client._client.chat.completions.create(
                 model=self._llm_client.model,

@@ -6,8 +6,6 @@ NEVER used in production.
 
 from __future__ import annotations
 
-from typing import List, Optional, Tuple
-
 from app.audio.models import AudioSegment, VADResult
 
 

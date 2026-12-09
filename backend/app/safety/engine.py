@@ -14,7 +14,7 @@ from app.core.logging_setup import get_logger
 from app.core.metrics import metrics
 from app.safety.matcher import SafetyMatcher
 from app.safety.responses import SafetyResponses
-from app.safety.rules import RuleResult, SafetyAction, SafetyRuleEvaluator
+from app.safety.rules import SafetyAction, SafetyRuleEvaluator
 
 logger = get_logger(__name__)
 
