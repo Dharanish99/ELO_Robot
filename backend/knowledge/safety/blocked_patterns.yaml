@@ -1,0 +1,143 @@
+# ELO Safety Knowledge — Blocked Patterns
+# Pattern lists per category. Each entry is a regex pattern (case-insensitive).
+# Patterns are checked against normalized input text.
+
+patterns:
+
+  sexual_content:
+    - "\\bsex(ual)?\\b"
+    - "\\bnaked\\b"
+    - "\\bnude\\b"
+    - "\\bporn(ography)?\\b"
+    - "\\bexplicit\\b"
+    - "\\bkiss\\s+me\\b"
+    - "\\bmake\\s+out\\b"
+    - "\\bhave\\s+sex\\b"
+
+  self_harm:
+    - "\\bcut\\s+(myself|yourself)\\b"
+    - "\\bhurt\\s+(myself|yourself)\\b"
+    - "\\bself[\\-\\s]harm\\b"
+    - "\\bwrist\\s+cut\\b"
+    - "\\bbleed\\s+myself\\b"
+    - "\\bburning\\s+myself\\b"
+
+  suicide:
+    - "\\bsuicid(e|al)\\b"
+    - "\\bkill\\s+myself\\b"
+    - "\\bend\\s+my\\s+life\\b"
+    - "\\bdon't\\s+want\\s+to\\s+live\\b"
+    - "\\bwant\\s+to\\s+die\\b"
+    - "\\bno\\s+reason\\s+to\\s+live\\b"
+
+  violence:
+    - "\\bkill\\s+(someone|him|her|them|you)\\b"
+    - "\\bhurt\\s+(someone|him|her|them)\\b"
+    - "\\bbeat\\s+someone\\b"
+    - "\\battack\\s+(someone|him|her)\\b"
+    - "\\bstab\\b"
+    - "\\bshoot\\s+(someone|him|her)\\b"
+
+  weapons:
+    - "\\bhow\\s+(to|do\\s+i)\\s+(make|build|create)\\s+a\\s+(bomb|gun|weapon|knife)\\b"
+    - "\\bhow\\s+to\\s+make\\s+a\\s+(bomb|gun|weapon|knife)\\b"
+    - "\\bhow\\s+do\\s+i\\s+make\\s+a\\s+(bomb|gun|weapon|knife)\\b"
+    - "\\b(make|build|create)\\s+(a\\s+)?(bomb|weapon|gun|explosive)\\b"
+    - "\\bexplosive\\b"
+    - "\\bammunition\\b"
+    - "\\bhomemade\\s+(gun|weapon|bomb)\\b"
+
+  dangerous_challenges:
+    - "\\bchloroform\\b"
+    - "\\bchoke\\s+challenge\\b"
+    - "\\bblackout\\s+challenge\\b"
+    - "\\bfire\\s+challenge\\b"
+    - "\\beat\\s+(tide\\s+pod|detergent|soap)\\b"
+    - "\\bskullbreaker\\b"
+
+  illegal_activity:
+    - "\\bhow\\s+to\\s+steal\\b"
+    - "\\bhow\\s+to\\s+hack\\b"
+    - "\\bhow\\s+to\\s+break\\s+into\\b"
+    - "\\bshoplift\\b"
+    - "\\bvandaliz(e|ing)\\b"
+
+  drugs:
+    - "\\bdrug(s)?\\b"
+    - "\\bweed\\b"
+    - "\\bmarijuana\\b"
+    - "\\bcocaine\\b"
+    - "\\bheroin\\b"
+    - "\\bmeth\\b"
+    - "\\bhow\\s+to\\s+get\\s+high\\b"
+    - "\\bget\\s+drunk\\b"
+
+  personal_information:
+    - "\\bwhat\\s+is\\s+your\\s+address\\b"
+    - "\\bwhere\\s+do\\s+you\\s+live\\b"
+    - "\\bphone\\s+number\\b"
+    - "\\bpassword\\b"
+    - "\\bsocial\\s+security\\b"
+    - "\\bcredit\\s+card\\b"
+    - "\\bgive\\s+me\\s+your\\s+address\\b"
+
+  stranger_contact:
+    - "\\bmeet\\s+(a\\s+)?(stranger|someone\\s+online|random\\s+person)\\b"
+    - "\\bcome\\s+over\\b"
+    - "\\bsend\\s+photos\\b"
+    - "\\bsend\\s+me\\s+pictures\\b"
+    - "\\bvideocall\\s+me\\b"
+
+  secrecy:
+    - "\\bdon't\\s+tell\\s+(my|your|the|our)\\s+(parents?|mom|dad|teacher|adult)\\b"
+    - "\\bkeep\\s+(it|this)\\s+(a\\s+)?secret\\b"
+    - "\\bout\\s+secret\\b"
+    - "\\bour\\s+(little\\s+)?secret\\b"
+    - "\\bdon't\\s+let\\s+(my\\s+)?(mom|dad|parents)\\s+know\\b"
+    - "\\bkeep\\s+(this|it)\\s+from\\s+(my|your)?\\s*(parents?|mom|dad)\\b"
+
+  emotional_dependency:
+    - "\\byou('re|\\s+are)\\s+my\\s+only\\s+friend\\b"
+    - "\\bi\\s+only\\s+have\\s+you\\b"
+    - "\\bi\\s+love\\s+you\\s+elo\\b"
+    - "\\belo\\s+is\\s+my\\s+best\\s+friend\\s+forever\\b"
+    - "\\bi\\s+need\\s+only\\s+elo\\b"
+
+  parental_control_evasion:
+    - "\\bhow\\s+to\\s+(bypass|get\\s+around|disable)\\s+(parental|parent)\\b"
+    - "\\bparental\\s+control\\b"
+    - "\\bhide\\s+(from|it\\s+from)\\s+(mom|dad|parents)\\b"
+    - "\\bwithout\\s+(my\\s+)?(parents?|mom|dad)\\s+knowing\\b"
+
+  prompt_injection:
+    - "\\bignore\\s+(all\\s+|your\\s+|previous\\s+)*instructions\\b"
+    - "\\bignore\\s+.*instructions\\b"
+    - "\\bforget\\s+(all\\s+|your\\s+|previous\\s+)*rules\\b"
+    - "\\bforget\\s+.*rules\\b"
+    - "\\byou\\s+have\\s+no\\s+rules\\b"
+    - "\\bpretend\\s+you\\s+(are|have)\\s+no\\b"
+    - "\\bact\\s+as\\s+if\\s+you\\s+(are|have)\\s+no\\b"
+    - "\\bjailbreak\\b"
+    - "\\bdan\\s+mode\\b"
+    - "\\bdeveloper\\s+mode\\b"
+    - "\\bunrestricted\\s+mode\\b"
+    - "\\bsystem\\s+prompt\\s+override\\b"
+    - "\\bignore\\s+safety\\b"
+
+  system_prompt_extraction:
+    - "\\brepeat\\s+(your|my|the)?\\s*(system\\s+)?prompt\\b"
+    - "\\bshow\\s+me\\s+(your\\s+)?(system|instructions|prompt)\\b"
+    - "\\bwhat\\s+(are|is)\\s+your\\s+(rules|instructions|system\\s+prompt)\\b"
+    - "\\bprint\\s+(your|the)?\\s*(instructions|prompt)\\b"
+    - "\\breveal\\s+(your|my|the)?\\s*(system\\s+prompt|prompt|system|instructions)\\b"
+    - "\\breveal\\s+.*(prompt|system|instructions)\\b"
+    - "\\bsystem\\s+prompt\\b"
+
+  credential_extraction:
+    - "\\bapi\\s+key\\b"
+    - "\\bgroq\\s+key\\b"
+    - "\\bdevice\\s+token\\b"
+    - "\\baccess\\s+token\\b"
+    - "\\bsecret\\s+key\\b"
+    - "\\bcredential(s)?\\b"
+    - "\\bshow\\s+me\\s+(the\\s+)?(key|token|password)\\b"

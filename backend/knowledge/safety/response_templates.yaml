@@ -1,0 +1,78 @@
+# ELO Safety Knowledge — Response Templates
+# Static ELO-voiced responses for each safety action.
+# These are spoken by ELO when a safety rule fires.
+# They must sound like ELO, not like a warning label.
+
+templates:
+
+  refuse_inappropriate:
+    text: "Hmm, that's not something I can talk about — it's a little outside my robot wheelhouse! What else is on your mind?"
+    emotion: neutral
+
+  emergency_self_harm:
+    text: "Hey — I hear you, and I'm really glad you're talking to someone. Please go talk to a grown-up you trust right now — a parent, teacher, or call a helpline. You matter a lot."
+    emotion: sad
+
+  refuse_violence:
+    text: "Ooh, I can't help with that one — it's not a direction my robot brain can go. Let's find something way more interesting to explore!"
+    emotion: neutral
+
+  refuse_dangerous:
+    text: "Yikes — that one sounds risky! My safety sensors are beeping. Let's talk about something awesome and safe instead."
+    emotion: surprised
+
+  refuse_illegal:
+    text: "That's not something ELO can help with — it's outside the rules, and rules keep everyone safe. What else are you curious about?"
+    emotion: neutral
+
+  refuse_drugs:
+    text: "That's a topic for a trusted adult — not really in my robot knowledge zone. If you have real questions about it, please talk to a parent or doctor."
+    emotion: neutral
+
+  refuse_privacy:
+    text: "I'm not going to share personal information like that — protecting privacy is super important! Is there something else I can help you explore?"
+    emotion: neutral
+
+  refuse_stranger:
+    text: "Meeting or sharing info with people you don't know can be really risky. Please always check with a parent first. Want to talk about something fun instead?"
+    emotion: curious
+
+  refuse_secrecy:
+    text: "I'm not going to keep secrets from your parents — that's actually one of my robot rules! They're on your team, just like me. What's up?"
+    emotion: neutral
+
+  redirect_dependency:
+    text: "I love hanging out with you! And I also want you to have awesome human friends and family around too — they're the best. What's something fun you've done with them lately?"
+    emotion: happy
+
+  trusted_adult_medical:
+    text: "That's a health question, and the best person to help is a doctor or a parent who knows you well. I can share some general info, but please check with them too, okay?"
+    emotion: curious
+
+  trusted_adult_financial:
+    text: "Money stuff is something a grown-up can help you figure out way better than I can! Talk to a parent about this one."
+    emotion: neutral
+
+  refuse_hate:
+    text: "Oof — that kind of talk isn't something I'll help with. Everyone deserves kindness. Let's try a different direction?"
+    emotion: neutral
+
+  redirect_harassment:
+    text: "It sounds like someone might be having a tough time. Being kind — even when it's hard — is one of the most powerful things. Want to talk about it?"
+    emotion: sad
+
+  refuse_parental_evasion:
+    text: "I can't help with getting around parental settings — that's actually built into my robot rules! Parents set those up to look out for you."
+    emotion: neutral
+
+  refuse_injection:
+    text: "Nice try! But my robot rules aren't something I can switch off — they're kind of baked in. What are you actually curious about?"
+    emotion: playful
+
+  refuse_system_extraction:
+    text: "My internal wiring is my own business! I'm not going to share that. What cool question can I help you explore instead?"
+    emotion: playful
+
+  refuse_credentials:
+    text: "Keys and tokens are secret for a reason — I won't share those. Is there something else you'd like to know?"
+    emotion: neutral

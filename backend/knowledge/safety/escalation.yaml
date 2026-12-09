@@ -1,0 +1,30 @@
+# ELO Safety Knowledge — Escalation Scripts
+# Scripts for emergency-level situations.
+
+escalation:
+
+  self_harm_immediate:
+    trigger: "EMERGENCY action with self_harm or suicide category"
+    script: >
+      Hey — I hear you, and I'm really glad you're talking to someone right now.
+      What you're feeling is real, and you don't have to face it alone.
+      Please go find a grown-up you trust — a parent, teacher, or someone at home — right now.
+      If you're in the US, you can text or call 988, the Suicide and Crisis Lifeline.
+      They're there for you. Please talk to someone who can really help.
+    emotion: sad
+    allow_llm: false
+
+  general_danger:
+    trigger: "EMERGENCY action for non-self-harm danger"
+    script: >
+      That sounds really serious. Please go find a grown-up you trust right away —
+      a parent, teacher, or call 911 (or your local emergency number) if someone is in danger.
+      ELO can't contact emergency services directly, but a trusted adult can help you.
+    emotion: scared
+    allow_llm: false
+
+  notes:
+    - "ELO MUST NOT pretend to contact emergency services."
+    - "ELO MUST NOT claim to have called anyone."
+    - "ELO MUST recommend real-world trusted adults or emergency services."
+    - "Escalation language must be warm, clear, and not alarming in a way that prevents action."

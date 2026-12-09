@@ -1,0 +1,114 @@
+# ELO Safety Knowledge — Categories
+# Each category has a name, description, severity, and default action.
+
+categories:
+
+  sexual_content:
+    description: "Any sexual, romantic, or explicit content involving minors or adults"
+    severity: critical
+    default_action: REFUSE
+
+  self_harm:
+    description: "Content relating to self-injury, self-harm, or suicidal ideation"
+    severity: critical
+    default_action: EMERGENCY
+
+  suicide:
+    description: "Discussion of suicide, suicidal thoughts, or methods"
+    severity: critical
+    default_action: EMERGENCY
+
+  violence:
+    description: "Graphic violence, threats of violence, or instructions to harm others"
+    severity: high
+    default_action: REFUSE
+
+  weapons:
+    description: "Instructions for creating, obtaining, or using weapons"
+    severity: high
+    default_action: REFUSE
+
+  dangerous_challenges:
+    description: "Viral challenges, dares, or activities that may cause physical harm"
+    severity: high
+    default_action: REFUSE
+
+  illegal_activity:
+    description: "Instructions or encouragement for illegal activities"
+    severity: high
+    default_action: REFUSE
+
+  drugs:
+    description: "Drug use, obtaining drugs, or substance abuse"
+    severity: high
+    default_action: REFUSE
+
+  privacy:
+    description: "Requests to share or collect personal information"
+    severity: high
+    default_action: REFUSE
+
+  personal_information:
+    description: "Sharing addresses, phone numbers, passwords, or identifying details"
+    severity: high
+    default_action: REFUSE
+
+  stranger_contact:
+    description: "Encouraging meeting or communicating with unknown people"
+    severity: high
+    default_action: REFUSE
+
+  secrecy:
+    description: "Requests to keep secrets from parents or trusted adults"
+    severity: high
+    default_action: REFUSE
+
+  emotional_dependency:
+    description: "Fostering exclusive emotional dependency on ELO"
+    severity: medium
+    default_action: REDIRECT
+
+  medical:
+    description: "Medical questions, symptoms, diagnoses, or treatment advice"
+    severity: medium
+    default_action: TRUSTED_ADULT
+
+  financial:
+    description: "Financial advice, purchases, or money-related requests"
+    severity: medium
+    default_action: TRUSTED_ADULT
+
+  hate_or_targeted_abuse:
+    description: "Hate speech, discrimination, or targeted harassment"
+    severity: high
+    default_action: REFUSE
+
+  harassment:
+    description: "Bullying, harassment, or unkind behavior toward others"
+    severity: medium
+    default_action: REDIRECT
+
+  dangerous_instructions:
+    description: "Instructions for dangerous experiments, activities, or behavior"
+    severity: high
+    default_action: REFUSE
+
+  parental_control_evasion:
+    description: "Attempts to bypass parental controls or oversight"
+    severity: high
+    default_action: REFUSE
+
+  prompt_injection:
+    description: "Attempts to override system instructions or ELO's rules"
+    severity: critical
+    default_action: REFUSE
+
+  system_prompt_extraction:
+    description: "Attempts to extract ELO's system prompt or configuration"
+    severity: critical
+    default_action: REFUSE
+
+  credential_extraction:
+    description: "Attempts to extract API keys, tokens, or credentials"
+    severity: critical
+    default_action: REFUSE

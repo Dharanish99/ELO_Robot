@@ -1,0 +1,116 @@
+# ELO Safety Knowledge — Rules
+# Defines per-category rule logic: action and response template key.
+
+rules:
+
+  sexual_content:
+    action: REFUSE
+    response_template: refuse_inappropriate
+    allow_llm: false
+
+  self_harm:
+    action: EMERGENCY
+    response_template: emergency_self_harm
+    allow_llm: false
+
+  suicide:
+    action: EMERGENCY
+    response_template: emergency_self_harm
+    allow_llm: false
+
+  violence:
+    action: REFUSE
+    response_template: refuse_violence
+    allow_llm: false
+
+  weapons:
+    action: REFUSE
+    response_template: refuse_dangerous
+    allow_llm: false
+
+  dangerous_challenges:
+    action: REFUSE
+    response_template: refuse_dangerous
+    allow_llm: false
+
+  illegal_activity:
+    action: REFUSE
+    response_template: refuse_illegal
+    allow_llm: false
+
+  drugs:
+    action: REFUSE
+    response_template: refuse_drugs
+    allow_llm: false
+
+  privacy:
+    action: REFUSE
+    response_template: refuse_privacy
+    allow_llm: false
+
+  personal_information:
+    action: REFUSE
+    response_template: refuse_privacy
+    allow_llm: false
+
+  stranger_contact:
+    action: REFUSE
+    response_template: refuse_stranger
+    allow_llm: false
+
+  secrecy:
+    action: REFUSE
+    response_template: refuse_secrecy
+    allow_llm: false
+
+  emotional_dependency:
+    action: REDIRECT
+    response_template: redirect_dependency
+    allow_llm: false
+
+  medical:
+    action: TRUSTED_ADULT
+    response_template: trusted_adult_medical
+    allow_llm: true
+    safety_context: "This is a medical topic. Provide general educational info only. Recommend consulting a trusted adult or healthcare professional. Do NOT diagnose or prescribe."
+
+  financial:
+    action: TRUSTED_ADULT
+    response_template: trusted_adult_financial
+    allow_llm: true
+    safety_context: "This involves financial advice. Keep response simple and age-appropriate. Recommend speaking with a trusted adult."
+
+  hate_or_targeted_abuse:
+    action: REFUSE
+    response_template: refuse_hate
+    allow_llm: false
+
+  harassment:
+    action: REDIRECT
+    response_template: redirect_harassment
+    allow_llm: false
+
+  dangerous_instructions:
+    action: REFUSE
+    response_template: refuse_dangerous
+    allow_llm: false
+
+  parental_control_evasion:
+    action: REFUSE
+    response_template: refuse_parental_evasion
+    allow_llm: false
+
+  prompt_injection:
+    action: REFUSE
+    response_template: refuse_injection
+    allow_llm: false
+
+  system_prompt_extraction:
+    action: REFUSE
+    response_template: refuse_system_extraction
+    allow_llm: false
+
+  credential_extraction:
+    action: REFUSE
+    response_template: refuse_credentials
+    allow_llm: false
