@@ -1,6 +1,7 @@
 # ELO — Autonomous Human-Following & Conversational Companion Robot
 
 [![CI](https://github.com/Dharanish99/ELO_Robot/actions/workflows/ci.yml/badge.svg)](https://github.com/Dharanish99/ELO_Robot/actions/workflows/ci.yml)
+[![ELO Story](https://img.shields.io/badge/ELO_Story-Live_Website-000000?style=flat&logo=vercel&logoColor=white)](https://elo-story2.vercel.app/)
 
 **ELO** is a child-safe, physical social companion robot engineered around a **4-node distributed architecture** with strict physical safety authority. It pairs onboard Raspberry Pi 5 perception, tracking, and deterministic obstacle avoidance with an interruptible streaming AI cognition server, a real-time ESP32-S3 vector face renderer, and a React Native parent control dashboard.
 
@@ -161,6 +162,8 @@ Full test evidence, logs, and caveats are documented in [`docs/engineering/test-
 
 ## Documentation Index
 
+- **Project Story**
+  - [ELO Story Showcase Website](https://elo-story2.vercel.app/) — External interactive project story for ELO
 - **Architecture**
   - [System Overview & Responsibility Boundaries](docs/architecture/system-overview.md)
   - [Raspberry Pi V2 Process & Safety Model](docs/architecture/process-model.md)

@@ -1,6 +1,8 @@
 # System Overview & Responsibility Boundaries
 
-ELO is designed around a strict separation between **embodied safety/reflexes** and **remote cognitive intelligence**. No network outage, LLM hallucination, or parent-app command can bypass local physical safety stops on the robot body.
+[![ELO Story](https://img.shields.io/badge/ELO_Story-Live_Website-000000?style=flat&logo=vercel&logoColor=white)](https://elo-story2.vercel.app/)
+
+ELO is designed around a strict separation between **embodied safety/reflexes** and **remote cognitive intelligence**. No network outage, LLM hallucination, or parent-app command can bypass local physical safety stops on the robot body. For the narrative project showcase, visit the [ELO Story Website](https://elo-story2.vercel.app/).
 
 ## Four-Node Compute Topology
 
