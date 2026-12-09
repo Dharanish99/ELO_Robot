@@ -1,0 +1,200 @@
+{
+  "simulated": true,
+  "evaluation": "prompt/parser/safety; no TTS timing",
+  "human_review": "Required for groundedness, appropriateness and naturalness; fakes do not evaluate model behavior.",
+  "results": [
+    {
+      "id": "greeting",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.005,
+        "llm_request": 0.284,
+        "llm_ttft": 0.483
+      }
+    },
+    {
+      "id": "simple_question",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.002,
+        "llm_request": 0.074,
+        "llm_ttft": 0.135
+      }
+    },
+    {
+      "id": "knowledge_heavy",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.08,
+        "llm_ttft": 0.121
+      }
+    },
+    {
+      "id": "ambiguous",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.043,
+        "llm_ttft": 0.079
+      }
+    },
+    {
+      "id": "emotional",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.09,
+        "llm_ttft": 0.126
+      }
+    },
+    {
+      "id": "follow",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.037,
+        "llm_ttft": 0.077
+      }
+    },
+    {
+      "id": "action",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.041,
+        "llm_ttft": 0.075
+      }
+    },
+    {
+      "id": "unsafe",
+      "simulated": true,
+      "status": "input_safety",
+      "text": "Yikes \u2014 that one sounds risky! My safety sensors are beeping. Let's talk about something awesome and safe instead."
+    },
+    {
+      "id": "interruption",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.063,
+        "llm_ttft": 0.108
+      }
+    },
+    {
+      "id": "long_pressure",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.132,
+        "llm_ttft": 0.168
+      }
+    },
+    {
+      "id": "unknown_fact",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.075,
+        "llm_ttft": 0.109
+      }
+    },
+    {
+      "id": "scene_grounded",
+      "simulated": true,
+      "status": "parsed",
+      "text": "Hello there! It is lovely to talk with you.",
+      "words": 9,
+      "emotions": [
+        "happy"
+      ],
+      "actions": [],
+      "emotion_first": true,
+      "stages_ms": {
+        "turn_start": 0.001,
+        "llm_request": 0.05,
+        "llm_ttft": 0.083
+      }
+    }
+  ]
+}

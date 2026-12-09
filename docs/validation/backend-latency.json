@@ -1,0 +1,66 @@
+{
+  "simulated": {
+    "turns": 60,
+    "failures": 0,
+    "disconnected": 0,
+    "cancelled": 10,
+    "simulated": true,
+    "first_audio_ms": {
+      "count": 50,
+      "p50": 11.984,
+      "p95": 17.929,
+      "p99": 27.66
+    },
+    "cancellation_ms": {
+      "count": 10,
+      "p50": 0.149,
+      "p95": 0.219,
+      "p99": 0.244
+    },
+    "turn_duration_ms": {
+      "count": 50,
+      "p50": 16.751,
+      "p95": 23.022,
+      "p99": 32.67
+    },
+    "llm_ttft_ms": {
+      "count": 50,
+      "p50": 0.026,
+      "p95": 0.039,
+      "p99": 0.056
+    },
+    "emotion_before_clause_fraction": 1.0
+  },
+  "live": {
+    "turns": 0,
+    "failures": 0,
+    "disconnected": 0,
+    "cancelled": 0,
+    "simulated": null,
+    "first_audio_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "cancellation_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "turn_duration_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "llm_ttft_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "emotion_before_clause_fraction": null
+  }
+}

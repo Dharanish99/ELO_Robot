@@ -1,0 +1,218 @@
+{
+  "summary": {
+    "turns": 10,
+    "failures": 0,
+    "disconnected": 0,
+    "cancelled": 10,
+    "simulated": true,
+    "first_audio_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "cancellation_ms": {
+      "count": 10,
+      "p50": 0.971,
+      "p95": 47.573,
+      "p99": 77.973
+    },
+    "turn_duration_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "llm_ttft_ms": {
+      "count": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
+    "emotion_before_clause_fraction": null
+  },
+  "measurement": "client endpoint to first PCM receipt; no DAC timing",
+  "input": "synthetic tone",
+  "records": [
+    {
+      "turn_id": "7dfd13f2-8e81-4441-afd0-625dcaf1f79d",
+      "session_id": "fcee218d-fa6d-41cf-a6d4-ad185c8d989e",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.251300000352785,
+        "cancel_requested": 2.3361999992630444,
+        "cancel_complete": 3.1548000006296206
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "edd4c1af-0dcc-4824-9a62-e4f786a86952",
+      "session_id": "d55076b7-0e1e-4071-a951-22d6a4ba4d00",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.0593000008375384,
+        "cancel_requested": 2.146400001947768,
+        "cancel_complete": 2.9488000000128523
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "0f98f9dd-5842-4b37-a6f3-7ec0100f545e",
+      "session_id": "bf280e6c-c22f-47ea-a22e-0877219e88dc",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.1411999987321906,
+        "cancel_requested": 2.2392999999283347,
+        "cancel_complete": 87.81200000157696
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "53f529e8-fce4-4886-ba05-c0663ce580df",
+      "session_id": "022293d1-ab4e-40f5-a2e2-220864a55a3c",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.005299997108523,
+        "cancel_requested": 2.077999997709412,
+        "cancel_complete": 2.743400000326801
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "1ee0dc78-e81e-47ab-b337-1136c1c4a360",
+      "session_id": "35e0eb87-b6c8-4a21-917a-5bb2168e66f9",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.053899999737041,
+        "cancel_requested": 2.127600000676466,
+        "cancel_complete": 3.2567999987804797
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "623e92de-5fb6-4bdb-b39b-aaae3923eedd",
+      "session_id": "e78a1288-9913-42a7-a27c-3b9df49fe3a9",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.039099999819882,
+        "cancel_requested": 2.1229000012681354,
+        "cancel_complete": 3.1971999997040257
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "f89fa087-e19d-47a4-8091-0539a01c52f2",
+      "session_id": "702b4ffb-4050-4c96-ae00-74b56c43792e",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 1.9253999998909421,
+        "cancel_requested": 1.998800002183998,
+        "cancel_complete": 2.9797999995935243
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "2cd12572-3be5-42fd-9f30-9cb44d4576a3",
+      "session_id": "fde06846-3e60-4395-8b84-6c7123362eae",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.2236000004340895,
+        "cancel_requested": 2.2965000025578775,
+        "cancel_complete": 3.019200001290301
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "7397d869-4431-4aac-998b-310afe689096",
+      "session_id": "18929a41-883c-4c40-b244-275e7721196f",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 1.8482000014046207,
+        "cancel_requested": 1.9199000016669743,
+        "cancel_complete": 2.8811000011046417
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    },
+    {
+      "turn_id": "695b3f88-f045-4457-a377-0c7cbeb4b368",
+      "session_id": "a847e28d-ba9d-4b1d-8a24-284337ce68ff",
+      "simulated": true,
+      "status": "cancelled",
+      "code": null,
+      "stages_ms": {
+        "turn_start": 0.0,
+        "endpoint": 2.28889999925741,
+        "cancel_requested": 2.3843999988457654,
+        "cancel_complete": 3.4984000012627803
+      },
+      "audio_bytes": 0,
+      "events": [
+        "turn_started",
+        "cancelled"
+      ]
+    }
+  ]
+}

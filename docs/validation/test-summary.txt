@@ -1,0 +1,27 @@
+Run date: 2026-09-28
+Environment: Windows, Python 3.12, CPU, DEV_MODE for integration tests.
+
+Original upstream archive at v1-baseline:
+  python -m pytest tests -q --tb=short
+  143 passed, 1 warning in 6.02s
+
+Final workspace:
+  python -m pytest tests -q --tb=short
+  198 passed, 1 warning in 7.18s
+
+Warning: installed Starlette TestClient deprecates its httpx backend.
+
+New-code static checks:
+  Ruff rules E9,F63,F7,F82,F401,I: All checks passed.
+  compileall for app, scripts and tests/v2: passed.
+
+Provider/prompt simulations:
+  50 WebSocket turns: completed, 0 failed.
+  10 cancellation/reconnect cycles: cancelled, 0 failed.
+  12 prompt evaluation fixtures: 0 harness errors (simulated).
+
+Real native check:
+  Official Silero TorchScript on CPU: loads; independently copied recurrent
+  states reject 400ms silence. Speech quality/hardware performance not tested.
+
+Live Groq, Kokoro speech, actual Pi and production targets: NOT RUN.
