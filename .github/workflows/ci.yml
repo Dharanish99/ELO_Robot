@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    name: Backend (pytest & ruff)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]" ruff
+      - name: Lint syntax and imports
+        run: ruff check app scripts tests/v2 --select E9,F63,F7,F82,F401,I
+      - name: Run test suite (DEV_MODE)
+        env:
+          DEV_MODE: "true"
+          ROBOT_DEVICE_TOKEN: "ci-test-token"
+        run: pytest tests -q
+
+  robot:
+    name: Robot Runtime (unittest & contracts)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: robot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install host-testable dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy opencv-python-headless pyserial websockets>=14.0
+      - name: Verify hardware profile and contract references
+        run: |
+          python -B tools/verify_hardware.py --json
+          python -B tools/verify_contract.py
+          python -B tools/run_golden_suite.py
+      - name: Run unit and replay tests
+        run: python -B -m unittest discover -s tests -q
+
+  dashboard:
+    name: Dashboard (TypeScript check)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Run TypeScript compiler check
+        run: npm run typecheck

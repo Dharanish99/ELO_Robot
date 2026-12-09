@@ -1,0 +1,127 @@
+# ==============================================================================
+# ELO Companion Robot — Monorepo .gitignore
+# ==============================================================================
+
+# ── Secrets & local environment overrides ─────────────────────────────────────
+.env
+**/.env
+**/.env.*
+!**/.env.example
+
+# ── Python environments, bytecode & tool caches ───────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.dll
+*.exe
+.venv/
+venv/
+env/
+ENV/
+robot/.build-tools/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.cache/
+
+# ── Databases, logs & runtime traces ──────────────────────────────────────────
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+logs/
+*.log
+*.jsonl
+
+# ── Audio recordings (preserve pre-rendered Pi reflex audio assets) ───────────
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+!robot/assets/reflex/**/*.wav
+
+# ── Downloaded ML weights (preserve checked-in Pi TFLite object detector) ─────
+backend/models/
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*.jit
+*.tflite
+*.mlmodel
+*.ckpt
+*.weights
+*.h5
+*.joblib
+*.pkl
+*.pickle
+!robot/models/detect.tflite
+
+# ── Robot runtime state, calibrations & generated Pi bundles ──────────────────
+robot/runtime/
+robot/release/
+robot/test-results/
+robot/data/affect.json
+robot/data/settings.json
+robot/data/golden_results_latest.json
+robot/data/motion_acceptance.json
+robot/data/*calibration.toml
+robot/data/*.csv
+
+# ── Dashboard (Node.js / Expo / React Native) ─────────────────────────────────
+node_modules/
+dashboard/.expo/
+dashboard/dist/
+dashboard/web-build/
+dashboard/expo-env.d.ts
+dashboard/ios/
+dashboard/android/
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.tsbuildinfo
+*.pem
+
+# ── Firmware build outputs (ESP32 / Arduino) ──────────────────────────────────
+firmware/**/build/
+*.elf
+*.hex
+*.uf2
+
+# ── Scratch, archives, IDEs & OS metadata ─────────────────────────────────────
+scratch/
+*.zip
+*.tar.gz
+*.tgz
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
