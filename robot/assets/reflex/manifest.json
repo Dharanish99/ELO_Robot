@@ -1,0 +1,93 @@
+{
+  "engine": "Piper",
+  "voice": "en_US-lessac-medium",
+  "encoding": "pcm_s16le",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "clips": [
+    {
+      "path": "acknowledgement/01.wav",
+      "text": "Mm-hm.",
+      "duration_s": 1.056,
+      "sha256": "e3214f87d99ab03ce3c2e77cf50afaa5b947b876a24d7ba9393a351f793af455"
+    },
+    {
+      "path": "acknowledgement/02.wav",
+      "text": "Okay.",
+      "duration_s": 0.72,
+      "sha256": "56286c01fdd490d60725b4ae403f6e1fdad87f7330284db7336d7eaab76749ff"
+    },
+    {
+      "path": "acknowledgement/03.wav",
+      "text": "Got it.",
+      "duration_s": 0.581,
+      "sha256": "94c4a47066b44cd63921df0633cb115283795fed323c9f3ddd36de2068daba82"
+    },
+    {
+      "path": "thinking/01.wav",
+      "text": "Hmm.",
+      "duration_s": 0.673,
+      "sha256": "ce14ec68582b6162aec48f7224225c8088f3c58201cdb2e00adfb1a1fc34bab9"
+    },
+    {
+      "path": "thinking/02.wav",
+      "text": "Let me think.",
+      "duration_s": 0.848,
+      "sha256": "034cd5fdfacec0d1b277e727b05ff329b5865f175932f4f8afbc8b2e44b8751e"
+    },
+    {
+      "path": "thinking/03.wav",
+      "text": "One moment.",
+      "duration_s": 0.824,
+      "sha256": "d945af41bf029e4c323207694a8c0bf6921d1e6362ca8ba2491dc41813770374"
+    },
+    {
+      "path": "delight/01.wav",
+      "text": "Ooh!",
+      "duration_s": 0.615,
+      "sha256": "f2a99785f3d415c42ba50584e4a5f2b4acfaa883c86f4ab35408d8b36ac9edef"
+    },
+    {
+      "path": "delight/02.wav",
+      "text": "That is fun!",
+      "duration_s": 0.906,
+      "sha256": "abc38ab384148e2aa2d9629251714fd0d0e7601b3ba0bae62b4ab5300567a136"
+    },
+    {
+      "path": "confusion/01.wav",
+      "text": "Hmm?",
+      "duration_s": 0.685,
+      "sha256": "c43254b2fb312d112a0f61ad1ea21342f653f0083b14cdc6c81265690f5c76fb"
+    },
+    {
+      "path": "confusion/02.wav",
+      "text": "I am stuck.",
+      "duration_s": 0.906,
+      "sha256": "abe87c4b9f698dc405319dc021807fd180e917a71477d5f7126cc8c7bc5ae935"
+    },
+    {
+      "path": "apology/01.wav",
+      "text": "I am offline.",
+      "duration_s": 0.975,
+      "sha256": "cee7a5d575186ecaab158520891a43fe0900c3fbbe7bae77186fc6b3405c6c75"
+    },
+    {
+      "path": "apology/02.wav",
+      "text": "I cannot connect right now.",
+      "duration_s": 1.8,
+      "sha256": "b9cefe3d1306cbe57a3ede1792897c0a86c1f94b90bd0f061da76175ffb238e5"
+    },
+    {
+      "path": "backchannel/01.wav",
+      "text": "I see.",
+      "duration_s": 0.743,
+      "sha256": "dc8b829311bf660e78222443852b13b17b5b7a00e4766b960e3773230f325125"
+    },
+    {
+      "path": "backchannel/02.wav",
+      "text": "Go on.",
+      "duration_s": 0.627,
+      "sha256": "d2d79541b9a32c9a52a1a26ec8d58c9716b7de75611757b90685a05ab8c45596"
+    }
+  ]
+}

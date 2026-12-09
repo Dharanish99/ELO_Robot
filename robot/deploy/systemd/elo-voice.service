@@ -1,0 +1,23 @@
+[Unit]
+Description=ELO V2 Voice Process (offline/replay-safe contract daemon)
+After=local-fs.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=elo
+Group=elo
+WorkingDirectory=/opt/elo
+RuntimeDirectory=elo-voice
+RuntimeDirectoryMode=0770
+ExecStart=/opt/elo/.venv/bin/python -m elo_runtime.daemon --role voice --socket /run/elo-voice/voice.sock
+Restart=on-failure
+RestartSec=1
+KillSignal=SIGTERM
+TimeoutStopSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

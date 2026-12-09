@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "evidence": "synthetic scenario inventory; no camera or microphone recordings were supplied",
+  "scenarios": [
+    {"id": "crossing_people", "requirement": "resolve selection against the frame timestamp; preserve target identity through crossings", "fixture": "metadata_only", "status": "not_run"},
+    {"id": "doorway", "requirement": "do not treat unknown side sensor coverage as clear", "fixture": "planner_sim", "status": "synthetic_only"},
+    {"id": "target_lost_sofa", "requirement": "expire target and stop follow request", "fixture": "metadata_only", "status": "not_run"},
+    {"id": "noisy_room", "requirement": "voice stream cancellation and sequence handling remain deterministic", "fixture": "voice_unit_tests", "status": "synthetic_only"},
+    {"id": "backend_offline", "requirement": "local affect and safety stay active without backend", "fixture": "metadata_only", "status": "not_run"},
+    {"id": "wifi_drop_mid_reply", "requirement": "stale turn output is rejected after cancellation", "fixture": "voice_unit_tests", "status": "synthetic_only"},
+    {"id": "barge_in", "requirement": "cancel old turn before accepting a new turn", "fixture": "voice_unit_tests", "status": "synthetic_only"},
+    {"id": "dead_end", "requirement": "planner emits zero translation when no safe side data exists", "fixture": "planner_sim", "status": "synthetic_only"},
+    {"id": "low_light", "requirement": "missing or low-confidence target cannot authorize translation", "fixture": "metadata_only", "status": "not_run"},
+    {"id": "child_and_adult", "requirement": "do not infer person range from uncalibrated body dimensions", "fixture": "target_model_unit_tests", "status": "synthetic_only"},
+    {"id": "sudden_loud_sound", "requirement": "withhold signed sound bearing until microphone channel order is verified", "fixture": "voice_unit_tests", "status": "synthetic_only"},
+    {"id": "ignored_ten_minutes", "requirement": "local affect remains bounded and decays without fabricated events", "fixture": "metadata_only", "status": "not_run"}
+  ]
+}

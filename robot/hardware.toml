@@ -1,0 +1,84 @@
+# Single runtime source for physical wiring and device formats.
+# Values marked as estimates remain calibration inputs, not measured facts.
+
+[meta]
+schema_version = 1
+board = "Raspberry Pi 5"
+gpio_chip_candidates = [4, 0]
+
+[motors]
+driver = "TB6612FNG"
+stby_gpio = 7
+left_in1 = 17
+left_in2 = 27
+left_pwm = 22
+right_in1 = 23
+right_in2 = 24
+right_pwm = 25
+pwm_hz = 800
+invert_left = true
+invert_right = false
+pwm_scale = 1.25
+
+[ultrasonic]
+driver = "HC-SR04-compatible"
+front_trigger = 5
+front_echo = 6
+left_trigger = 12
+left_echo = 13
+right_trigger = 16
+right_echo = 26
+speed_of_sound_cm_s = 34300.0
+sensor_timeout_ms = 30
+snapshot_ttl_ms = 300
+trigger_spacing_ms = 100
+echo_level_shifting_required = true
+
+[camera]
+driver = "Picamera2"
+width = 640
+height = 480
+fps = 30
+horizontal_fov_deg = 53.5
+vertical_fov_deg = 41.4
+focal_x_px = 635.0
+focal_y_px = 635.0
+geometry_evidence = "knowledge_base_estimate_calibration_required"
+detector_model_path = "models/detect.tflite"
+detector_sha256 = "e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13"
+
+[display]
+driver = "ESP32-S3 Face V3"
+transport = "uart"
+uart_port = "/dev/ttyAMA0"
+uart_tx_gpio = 14
+uart_rx_gpio = 15
+baudrate = 460800
+frame_fps = 30
+ack_deadline_ms = 300
+window_size = 4
+
+[audio]
+driver = "ALSA"
+capture_device = "plughw:ELOAUDIO,0"
+capture_format = "S16_LE"
+capture_rate_hz = 16000
+capture_channels = 1
+capture_physical_format = "S32_LE"
+capture_physical_rate_hz = 48000
+capture_physical_channels = 2
+playback_device = "plughw:ELOAUDIO,1"
+playback_format = "S16_LE"
+playback_rate_hz = 48000
+playback_channels = 2
+i2s_gpios = [18, 19, 20, 21]
+microphone_channel_order = "unverified"
+microphone_spacing_m = 0.08
+
+[calibration]
+camera_path = "data/camera_calibration.toml"
+range_path = "data/range_calibration.toml"
+drive_path = "data/drive_calibration.toml"
+microphone_path = "data/microphone_calibration.toml"
+range_required_for_translation = true
+drive_required_for_translation = true
